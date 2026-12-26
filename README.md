@@ -24,9 +24,9 @@
   - [Bottom-Up Methods](#bottom-up-methods)
   - [Transformer-Based Methods](#transformer-based-methods)
 - [🎭 3D Human Pose Estimation](#-3d-human-pose-estimation)
-  - [Monocular 3D Pose](#monocular-3d-pose)
-  - [Multi-View 3D Pose](#multi-view-3d-pose)
-  - [Video-Based 3D Pose](#video-based-3d-pose)
+  - [Monocular 3D Pose Methods](#-monocular-3d-pose-methods)
+  - [Video-Based Temporal 3D Pose](#-video-based-temporal-3d-pose)
+  - [Multi-View 3D Pose Estimation](#-multi-view-3d-pose-estimation)
 - [✋ Hand Pose Estimation](#-hand-pose-estimation)
 - [😊 Face & Facial Landmark Detection](#-face--facial-landmark-detection)
 - [👤 Whole-Body Pose Estimation](#-whole-body-pose-estimation)
@@ -63,8 +63,8 @@ Human Pose Estimation (HPE) is the task of estimating the configuration of the b
 | 2025 | A Survey of the State of the Art in Monocular 3D Human Pose Estimation | Sensors | [Paper](https://www.mdpi.com/1424-8220/25/8/2409) |
 | 2024 | A survey on deep 3D human pose estimation | AI Review | [Paper](https://link.springer.com/article/10.1007/s10462-024-11019-3) |
 | 2024 | Deep Learning for 3D Human Pose Estimation and Mesh Recovery | arXiv | [Paper](https://arxiv.org/abs/2402.18844) |
-| 2023 | Deep Learning-based Human Pose Estimation: A Survey | ACM Computing Surveys | [Paper](https://dl.acm.com/doi/10.1145/3603618) |
-| 2022 | Recent Advances of Monocular 2D and 3D HPE: A Deep Learning Perspective | ACM Computing Surveys | [Paper](https://dl.acm.com/doi/10.1145/3524497) |
+| 2023 | Deep Learning-based Human Pose Estimation: A Survey | ACM Computing Surveys | [Paper](https://dl.acm.org/doi/10.1145/3603618) |
+| 2022 | Recent Advances of Monocular 2D and 3D HPE: A Deep Learning Perspective | ACM Computing Surveys | [Paper](https://dl.acm.org/doi/10.1145/3524497) |
 
 ---
 
